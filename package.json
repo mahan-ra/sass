@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "sass": "^1.89.2"
+  },
+  "name": "sass2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+"sass": "node-sass --watch scss/ -o css/ --recoursive"},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
